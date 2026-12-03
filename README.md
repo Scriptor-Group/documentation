@@ -12,6 +12,8 @@ Cette documentation s'adresse aux développeurs qui intègrent Devana, aux équi
 | Intégrer un assistant dans un site web | [Intégration par iframe](./api/integration/iframe.md) |
 | Donner aux agents l'accès à vos services | [Outils personnalisés](./api/integration/tools.md) |
 | Automatiser des traitements | [Nœuds n8n](./sdks/n8n-nodes-devana.md) |
+| Créer des documents à partir de modèles dans Suite 366 | [Modèles de documents](./suite-366/modeles-de-documents.md) |
+| Donner à un agent l'accès à un NAS Synology | [Connecteur NAS Synology](./suite-366/connecteur-nas-synology.md) |
 | Installer Devana sur votre infrastructure | [Prérequis et dimensionnement](./deployment/requirements.md) |
 | Connecter votre annuaire d'entreprise | [Authentification unique (SSO)](./deployment/authentication/README.md) |
 | Évaluer la sécurité et la protection des données | [Exigences de sécurité](./deployment/requirements.md#-requirements-sécurité) et [politique de confidentialité](./others/RGPD.md) |
@@ -23,6 +25,7 @@ Cette documentation s'adresse aux développeurs qui intègrent Devana, aux équi
 | Plateforme Devana | Agents IA, conversations, bases de connaissances, API | [API](./api/README.md), [déploiement](./deployment/README.md) |
 | Odin | Extraction du contenu des documents (texte, tableaux, OCR) | [Service Odin](./deployment/services/services/odin.md) |
 | Argos | Connecteur SharePoint on-premise pour les agents (MCP) | [Argos](./deployment/argos/README.md) |
+| Suite 366 | Fichiers, messagerie, calendrier et agents IA dans une même application | [Guides d'utilisation](./suite-366/README.md) |
 | Compléments Office Suite 366 | Assistant IA dans Word, Excel, PowerPoint et Outlook | [Compléments Office](./deployment/office-addins/README.md) |
 | SDK et intégrations | WebSocket, n8n, streaming des réponses | [SDK](./sdks/README.md) |
 
