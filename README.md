@@ -64,7 +64,7 @@ Le champ `model` contient l'identifiant de l'agent qui répond. Paramètres, str
 
 | Composant | Version | Historique |
 |---|---|---|
-| Plateforme Devana | 1.3.9 | [Notes de version](./changelogs/devana/README.md) |
+| Plateforme Devana | 1.3.12 | [Notes de version](./changelogs/devana/README.md) |
 | Odin | 2.0.32 | [Notes de version](./changelogs/odin/README.md) |
 | Suite 366 | 1.35.0 | [Notes de version](./changelogs/suite-366/README.md) |
 
