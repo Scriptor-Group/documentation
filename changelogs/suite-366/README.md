@@ -6,7 +6,8 @@ Les versions antérieures à 1.25.0 ne sont pas encore documentées ici.
 
 ## Versions (v1.x)
 
-- [v1.45.0](./v1/v1.45.0.md) - Dernière version
+- [v1.45.1](./v1/v1.45.1.md) - Dernière version
+- [v1.45.0](./v1/v1.45.0.md)
 - [v1.44.0](./v1/v1.44.0.md)
 - [v1.43.0](./v1/v1.43.0.md)
 - [v1.42.0](./v1/v1.42.0.md)
